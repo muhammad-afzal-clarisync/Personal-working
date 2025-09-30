@@ -1,0 +1,430 @@
+2025-09-29 19:13:00,543 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:13:00,544 - ERROR - fastapi-ai - Failed while searching similar projects for query 'add the new GPU to support for the AI development'
+Traceback (most recent call last):
+  File "D:\Agent\fastapi_ai_app\app\services\rag_services\vector_service.py", line 51, in search_similar_projects
+    index = get_pinecone_index(INDEX_NAME)
+                               ^^^^^^^^^^
+NameError: name 'INDEX_NAME' is not defined
+2025-09-29 19:13:30,135 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:13:30,136 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:13:33,924 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:13:35,041 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:13:36,637 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'automate_payroll_management',
+              'metadata': {'category': 'IT Infrastructure',
+                           'equipment_lead_time_days': 12.0,
+                           'impact_area': 'Client, Operations, Finance',
+                           'objective': 'Automate payroll management',
+                           'priority': 'P5',
+                           'project_budget_usd': 173434.0,
+                           'project_end_date': '2025-12-16',
+                           'project_start_date': '2025-10-19',
+                           'required_capacity': '7 systems/modules',
+                           'risk_level': 'Low',
+                           'title': 'Automate payroll management'},
+              'score': 0.162315369,
+              'values': []},
+             {'id': 'streamline_recruitment_process',
+              'metadata': {'category': 'Finance',
+                           'equipment_lead_time_days': 56.0,
+                           'impact_area': 'Operations',
+                           'objective': 'Streamline recruitment process',
+                           'priority': 'P3',
+                           'project_budget_usd': 66902.0,
+                           'project_end_date': '2026-03-09',
+                           'project_start_date': '2025-10-05',
+                           'required_capacity': '6 systems/modules',
+                           'risk_level': 'High',
+                           'title': 'Streamline recruitment process'},
+              'score': 0.158006683,
+              'values': []},
+             {'id': 'enhance_project_tracking_system',
+              'metadata': {'category': 'IT Infrastructure',
+                           'equipment_lead_time_days': 45.0,
+                           'impact_area': 'Client',
+                           'objective': 'Enhance project tracking system',
+                           'priority': 'P3',
+                           'project_budget_usd': 101335.0,
+                           'project_end_date': '2026-02-17',
+                           'project_start_date': '2025-10-24',
+                           'required_capacity': '2 systems/modules',
+                           'risk_level': 'High',
+                           'title': 'Enhance project tracking system'},
+              'score': 0.158950806,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:13:36,638 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Automate payroll management | priority: P5 | risk: Low | impact_areas: [] | score: 0.162', '- title: Streamline recruitment process | priority: P3 | risk: High | impact_areas: [] | score: 0.158', '- title: Enhance project tracking system | priority: P3 | risk: High | impact_areas: [] | score: 0.159']
+2025-09-29 19:13:41,220 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:13:41,221 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:15:29,522 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:15:29,523 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:15:29,524 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:15:30,064 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:15:31,480 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'automate_payroll_management',
+              'metadata': {'category': 'IT Infrastructure',
+                           'equipment_lead_time_days': 12.0,
+                           'impact_area': 'Client, Operations, Finance',
+                           'objective': 'Automate payroll management',
+                           'priority': 'P5',
+                           'project_budget_usd': 173434.0,
+                           'project_end_date': '2025-12-16',
+                           'project_start_date': '2025-10-19',
+                           'required_capacity': '7 systems/modules',
+                           'risk_level': 'Low',
+                           'title': 'Automate payroll management'},
+              'score': 0.596624374,
+              'values': []},
+             {'id': 'introduce_expense_tracking_system',
+              'metadata': {'category': 'HR & Admin',
+                           'equipment_lead_time_days': 19.0,
+                           'impact_area': 'Compliance, Client, Finance',
+                           'objective': 'Introduce expense tracking system',
+                           'priority': 'P4',
+                           'project_budget_usd': 129770.0,
+                           'project_end_date': '2026-02-11',
+                           'project_start_date': '2025-10-05',
+                           'required_capacity': '46 team members',
+                           'risk_level': 'Low',
+                           'title': 'Introduce expense tracking system'},
+              'score': 0.478052139,
+              'values': []},
+             {'id': 'improve_client_communication_workflow',
+              'metadata': {'category': 'HR & Admin',
+                           'equipment_lead_time_days': 37.0,
+                           'impact_area': 'Compliance',
+                           'objective': 'Improve client communication workflow',
+                           'priority': 'P0',
+                           'project_budget_usd': 40992.0,
+                           'project_end_date': '2026-03-01',
+                           'project_start_date': '2025-10-15',
+                           'required_capacity': '29 team members',
+                           'risk_level': 'Low',
+                           'title': 'Improve client communication workflow'},
+              'score': 0.448150635,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:15:31,481 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Automate payroll management | priority: P5 | risk: Low | impact_areas: [] | score: 0.597', '- title: Introduce expense tracking system | priority: P4 | risk: Low | impact_areas: [] | score: 0.478', '- title: Improve client communication workflow | priority: P0 | risk: Low | impact_areas: [] | score: 0.448']
+2025-09-29 19:15:35,802 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:15:35,803 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:18:53,645 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:18:53,646 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:18:54,277 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:18:55,647 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:18:57,241 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'automate_payroll_management',
+              'metadata': {'category': 'IT Infrastructure',
+                           'equipment_lead_time_days': 12.0,
+                           'impact_area': 'Client, Operations, Finance',
+                           'objective': 'Automate payroll management',
+                           'priority': 'P5',
+                           'project_budget_usd': 173434.0,
+                           'project_end_date': '2025-12-16',
+                           'project_start_date': '2025-10-19',
+                           'required_capacity': '7 systems/modules',
+                           'risk_level': 'Low',
+                           'title': 'Automate payroll management'},
+              'score': 0.596624374,
+              'values': []},
+             {'id': 'introduce_expense_tracking_system',
+              'metadata': {'category': 'HR & Admin',
+                           'equipment_lead_time_days': 19.0,
+                           'impact_area': 'Compliance, Client, Finance',
+                           'objective': 'Introduce expense tracking system',
+                           'priority': 'P4',
+                           'project_budget_usd': 129770.0,
+                           'project_end_date': '2026-02-11',
+                           'project_start_date': '2025-10-05',
+                           'required_capacity': '46 team members',
+                           'risk_level': 'Low',
+                           'title': 'Introduce expense tracking system'},
+              'score': 0.478052139,
+              'values': []},
+             {'id': 'improve_client_communication_workflow',
+              'metadata': {'category': 'HR & Admin',
+                           'equipment_lead_time_days': 37.0,
+                           'impact_area': 'Compliance',
+                           'objective': 'Improve client communication workflow',
+                           'priority': 'P0',
+                           'project_budget_usd': 40992.0,
+                           'project_end_date': '2026-03-01',
+                           'project_start_date': '2025-10-15',
+                           'required_capacity': '29 team members',
+                           'risk_level': 'Low',
+                           'title': 'Improve client communication workflow'},
+              'score': 0.448150635,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:18:57,242 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Automate payroll management | priority: P5 | risk: Low | impact_areas: [] | score: 0.597', '- title: Introduce expense tracking system | priority: P4 | risk: Low | impact_areas: [] | score: 0.478', '- title: Improve client communication workflow | priority: P0 | risk: Low | impact_areas: [] | score: 0.448']
+2025-09-29 19:19:01,923 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:19:01,923 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:42:21,940 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:42:21,940 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:42:21,941 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:42:23,126 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:42:24,652 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'improve_client_communication_workflow',
+              'metadata': {'category': 'HR & Admin',
+                           'equipment_lead_time_days': 37.0,
+                           'impact_area': 'Compliance',
+                           'objective': 'Improve client communication workflow',
+                           'priority': 'P0',
+                           'project_budget_usd': 40992.0,
+                           'project_end_date': '2026-03-01',
+                           'project_start_date': '2025-10-15',
+                           'required_capacity': '29 team members',
+                           'risk_level': 'Low',
+                           'title': 'Improve client communication workflow'},
+              'score': 0.764446318,
+              'values': []},
+             {'id': 'implement_employee_performance_reviews',
+              'metadata': {'category': 'Client Relations',
+                           'equipment_lead_time_days': 16.0,
+                           'impact_area': 'Client, Strategic',
+                           'objective': 'Implement employee performance '
+                                        'reviews',
+                           'priority': 'P4',
+                           'project_budget_usd': 116058.0,
+                           'project_end_date': '2026-02-02',
+                           'project_start_date': '2025-10-24',
+                           'required_capacity': '4 systems/modules',
+                           'risk_level': 'High',
+                           'title': 'Implement employee performance reviews'},
+              'score': 0.549041808,
+              'values': []},
+             {'id': 'introduce_expense_tracking_system',
+              'metadata': {'category': 'HR & Admin',
+                           'equipment_lead_time_days': 19.0,
+                           'impact_area': 'Compliance, Client, Finance',
+                           'objective': 'Introduce expense tracking system',
+                           'priority': 'P4',
+                           'project_budget_usd': 129770.0,
+                           'project_end_date': '2026-02-11',
+                           'project_start_date': '2025-10-05',
+                           'required_capacity': '46 team members',
+                           'risk_level': 'Low',
+                           'title': 'Introduce expense tracking system'},
+              'score': 0.524385512,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:42:24,653 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Improve client communication workflow | priority: P0 | risk: Low | impact_areas: [] | score: 0.764', '- title: Implement employee performance reviews | priority: P4 | risk: High | impact_areas: [] | score: 0.549', '- title: Introduce expense tracking system | priority: P4 | risk: Low | impact_areas: [] | score: 0.524']
+2025-09-29 19:42:28,603 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:42:28,604 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:43:47,932 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:43:47,932 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:43:47,933 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:43:49,178 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:43:50,733 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'enhance_cybersecurity_compliance',
+              'metadata': {'category': 'Project Management',
+                           'equipment_lead_time_days': 53.0,
+                           'impact_area': 'Compliance, Operations',
+                           'objective': 'Enhance cybersecurity compliance',
+                           'priority': 'P4',
+                           'project_budget_usd': 135556.0,
+                           'project_end_date': '2025-12-28',
+                           'project_start_date': '2025-10-26',
+                           'required_capacity': '14 team members',
+                           'risk_level': 'Medium',
+                           'title': 'Enhance cybersecurity compliance'},
+              'score': 0.631981909,
+              'values': []},
+             {'id': 'implement_employee_performance_reviews',
+              'metadata': {'category': 'Client Relations',
+                           'equipment_lead_time_days': 16.0,
+                           'impact_area': 'Client, Strategic',
+                           'objective': 'Implement employee performance '
+                                        'reviews',
+                           'priority': 'P4',
+                           'project_budget_usd': 116058.0,
+                           'project_end_date': '2026-02-02',
+                           'project_start_date': '2025-10-24',
+                           'required_capacity': '4 systems/modules',
+                           'risk_level': 'High',
+                           'title': 'Implement employee performance reviews'},
+              'score': 0.362914115,
+              'values': []},
+             {'id': 'enhance_project_tracking_system',
+              'metadata': {'category': 'IT Infrastructure',
+                           'equipment_lead_time_days': 45.0,
+                           'impact_area': 'Client',
+                           'objective': 'Enhance project tracking system',
+                           'priority': 'P3',
+                           'project_budget_usd': 101335.0,
+                           'project_end_date': '2026-02-17',
+                           'project_start_date': '2025-10-24',
+                           'required_capacity': '2 systems/modules',
+                           'risk_level': 'High',
+                           'title': 'Enhance project tracking system'},
+              'score': 0.358964,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:43:50,734 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Enhance cybersecurity compliance | priority: P4 | risk: Medium | impact_areas: [] | score: 0.632', '- title: Implement employee performance reviews | priority: P4 | risk: High | impact_areas: [] | score: 0.363', '- title: Enhance project tracking system | priority: P3 | risk: High | impact_areas: [] | score: 0.359']
+2025-09-29 19:43:55,683 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:43:55,683 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:48:37,686 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:48:37,687 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:48:38,367 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:48:39,484 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:48:40,849 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'enhance_cybersecurity_compliance',
+              'metadata': {'category': 'Project Management',
+                           'equipment_lead_time_days': 53.0,
+                           'impact_area': 'Compliance, Operations',
+                           'objective': 'Enhance cybersecurity compliance',
+                           'priority': 'P4',
+                           'project_budget_usd': 135556.0,
+                           'project_end_date': '2025-12-28',
+                           'project_start_date': '2025-10-26',
+                           'required_capacity': '14 team members',
+                           'risk_level': 'Medium',
+                           'title': 'Enhance cybersecurity compliance'},
+              'score': 0.632059097,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:48:40,850 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Enhance cybersecurity compliance | priority: P4 | risk: Medium | impact_areas: [] | score: 0.632']
+2025-09-29 19:48:45,771 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:48:45,772 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:50:30,287 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:50:30,287 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:50:30,997 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:50:32,067 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:50:33,554 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'enhance_cybersecurity_compliance',
+              'metadata': {'category': 'Project Management',
+                           'equipment_lead_time_days': 53.0,
+                           'impact_area': 'Compliance, Operations',
+                           'objective': 'Enhance cybersecurity compliance',
+                           'priority': 'P4',
+                           'project_budget_usd': 135556.0,
+                           'project_end_date': '2025-12-28',
+                           'project_start_date': '2025-10-26',
+                           'required_capacity': '14 team members',
+                           'risk_level': 'Medium',
+                           'title': 'Enhance cybersecurity compliance'},
+              'score': 0.631981909,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:50:33,555 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Enhance cybersecurity compliance | priority: P4 | risk: Medium | impact_areas: [] | score: 0.632']
+2025-09-29 19:50:37,554 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:50:37,555 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:51:21,890 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:51:21,890 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:51:24,621 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:51:26,301 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:51:27,802 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'enhance_cybersecurity_compliance',
+              'metadata': {'category': 'Project Management',
+                           'equipment_lead_time_days': 53.0,
+                           'impact_area': 'Compliance, Operations',
+                           'objective': 'Enhance cybersecurity compliance',
+                           'priority': 'P4',
+                           'project_budget_usd': 135556.0,
+                           'project_end_date': '2025-12-28',
+                           'project_start_date': '2025-10-26',
+                           'required_capacity': '14 team members',
+                           'risk_level': 'Medium',
+                           'title': 'Enhance cybersecurity compliance'},
+              'score': 0.631981909,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:51:27,802 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Enhance cybersecurity compliance | priority: P4 | risk: Medium | impact_areas: [] | score: 0.632| project_budget_usd: 135556.0']
+2025-09-29 19:51:32,424 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:51:32,424 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-29 19:52:37,138 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-29 19:52:37,138 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-29 19:52:37,139 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-29 19:52:37,819 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-29 19:52:39,386 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'enhance_cybersecurity_compliance',
+              'metadata': {'category': 'Project Management',
+                           'equipment_lead_time_days': 53.0,
+                           'impact_area': 'Compliance, Operations',
+                           'objective': 'Enhance cybersecurity compliance',
+                           'priority': 'P4',
+                           'project_budget_usd': 135556.0,
+                           'project_end_date': '2025-12-28',
+                           'project_start_date': '2025-10-26',
+                           'required_capacity': '14 team members',
+                           'risk_level': 'Medium',
+                           'title': 'Enhance cybersecurity compliance'},
+              'score': 0.602905333,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-29 19:52:39,386 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Enhance cybersecurity compliance | priority: P4 | risk: Medium | impact_areas: [] | score: 0.603| project_budget_usd: 135556.0']
+2025-09-29 19:52:42,729 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-29 19:52:42,729 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-30 09:20:37,153 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-30 09:20:37,154 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-30 09:20:37,155 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-30 09:20:39,287 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-30 09:20:41,440 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'enhance_cybersecurity_compliance',
+              'metadata': {'category': 'Project Management',
+                           'equipment_lead_time_days': 53.0,
+                           'impact_area': 'Compliance, Operations',
+                           'objective': 'Enhance cybersecurity compliance',
+                           'priority': 'P4',
+                           'project_budget_usd': 135556.0,
+                           'project_end_date': '2025-12-28',
+                           'project_start_date': '2025-10-26',
+                           'required_capacity': '14 team members',
+                           'risk_level': 'Medium',
+                           'title': 'Enhance cybersecurity compliance'},
+              'score': 0.603104591,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-30 09:20:41,441 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Enhance cybersecurity compliance | priority: P4 | risk: Medium | impact_areas: [] | score: 0.603| project_budget_usd: 135556.0']
+2025-09-30 09:20:45,772 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-30 09:20:45,772 - DEBUG - fastapi-ai - assistant message: {assistant_message}
+2025-09-30 09:21:36,735 - DEBUG - fastapi-ai - 🚀 FastAPI app starting up
+2025-09-30 09:21:36,735 - INFO - fastapi-ai - PINECE_API_KEY=pcsk_3j6GCP_QJoNBAd8PypbvxNnVKfiksZGCvnjVsZWPLJfdb6NcZ9Co8xTSvpWDiyxyoTBp9x
+2025-09-30 09:21:38,493 - DEBUG - fastapi-ai - Using Pinecone index: software-house-operations
+2025-09-30 09:21:40,229 - DEBUG - fastapi-ai - Generated query embedding with 1536 dimensions
+2025-09-30 09:21:42,117 - DEBUG - fastapi-ai - vector searc: {'matches': [{'id': 'enhance_cybersecurity_compliance',
+              'metadata': {'category': 'Project Management',
+                           'equipment_lead_time_days': 53.0,
+                           'impact_area': 'Compliance, Operations',
+                           'objective': 'Enhance cybersecurity compliance',
+                           'priority': 'P4',
+                           'project_budget_usd': 135556.0,
+                           'project_end_date': '2025-12-28',
+                           'project_start_date': '2025-10-26',
+                           'required_capacity': '14 team members',
+                           'risk_level': 'Medium',
+                           'title': 'Enhance cybersecurity compliance'},
+              'score': 0.603104591,
+              'values': []},
+             {'id': 'enhance_project_tracking_system',
+              'metadata': {'category': 'IT Infrastructure',
+                           'equipment_lead_time_days': 45.0,
+                           'impact_area': 'Client',
+                           'objective': 'Enhance project tracking system',
+                           'priority': 'P3',
+                           'project_budget_usd': 101335.0,
+                           'project_end_date': '2026-02-17',
+                           'project_start_date': '2025-10-24',
+                           'required_capacity': '2 systems/modules',
+                           'risk_level': 'High',
+                           'title': 'Enhance project tracking system'},
+              'score': 0.43187809,
+              'values': []},
+             {'id': 'migrate_applications_to_cloud',
+              'metadata': {'category': 'Client Relations',
+                           'equipment_lead_time_days': 41.0,
+                           'impact_area': 'Compliance',
+                           'objective': 'Migrate applications to cloud',
+                           'priority': 'P3',
+                           'project_budget_usd': 108498.0,
+                           'project_end_date': '2026-04-10',
+                           'project_start_date': '2025-10-18',
+                           'required_capacity': '9 systems/modules',
+                           'risk_level': 'High',
+                           'title': 'Migrate applications to cloud'},
+              'score': 0.417176247,
+              'values': []}],
+ 'namespace': '',
+ 'usage': {'read_units': 1}}
+2025-09-30 09:21:42,118 - DEBUG - fastapi-ai - pinecone context lines: ['- title: Enhance cybersecurity compliance | priority: P4 | risk: Medium | impact_areas: [] | score: 0.603| project_budget_usd: 135556.0', '- title: Enhance project tracking system | priority: P3 | risk: High | impact_areas: [] | score: 0.432| project_budget_usd: 101335.0', '- title: Migrate applications to cloud | priority: P3 | risk: High | impact_areas: [] | score: 0.417| project_budget_usd: 108498.0']
+2025-09-30 09:21:48,802 - DEBUG - fastapi-ai - raw: {raw}
+2025-09-30 09:21:48,803 - DEBUG - fastapi-ai - assistant message: {assistant_message}

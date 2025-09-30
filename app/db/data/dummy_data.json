@@ -1,0 +1,72 @@
+[
+  {
+    "title": "ERP System Upgrade",
+    "scope_of_work": "This project involves upgrading the company’s enterprise resource planning system to the latest version to improve data accuracy, reporting, and operational efficiency. The priority is set as P1 since timely execution will directly affect monthly financial closings and supply chain visibility. The main objective is to enhance business process integration across finance, operations, and HR in a single platform. Risk level is medium due to potential downtime and migration challenges. Impact areas include Finance, Operations, and Strategic decision-making since accurate and timely information is crucial for management oversight.",
+    "priority": "P1",
+    "risk_level": "Medium",
+    "impact_areas": ["Finance", "Operations", "Strategic"]
+  },
+  {
+    "title": "Data Center Modernization",
+    "scope_of_work": "The project covers upgrading servers, storage, and networking infrastructure at the primary data center to ensure resilience, reduce latency, and improve disaster recovery capabilities. Priority is P0 since business continuity depends on stable IT operations. The objective is to provide a reliable and scalable backbone for enterprise applications. Risk level is high due to potential failures during migration and the critical nature of data handling. Impact areas are Operations, Client trust, and Strategic positioning as IT stability directly influences service delivery.",
+    "priority": "P0",
+    "risk_level": "High",
+    "impact_areas": ["Operations", "Client", "Strategic"]
+  },
+  {
+    "title": "Safety Training Initiative",
+    "scope_of_work": "This initiative aims to design and deliver comprehensive workplace safety training modules for field staff and contractors. The content will cover hazard identification, emergency protocols, and personal protective equipment usage. Priority is P2 as it supports compliance with new regulatory requirements. Objective is to reduce workplace accidents and increase employee safety awareness. Risk level is low since the training rollout has limited operational risks. Impact areas include Safety, Operations, and Sustainability as it promotes safe working environments and long-term compliance.",
+    "priority": "P2",
+    "risk_level": "Low",
+    "impact_areas": ["Safety", "Operations", "Sustainability"]
+  },
+  {
+    "title": "Client Relationship Portal",
+    "scope_of_work": "The project involves creating a self-service client portal for order tracking, invoice payments, and issue resolution. The priority is P1 to improve client satisfaction and reduce support workload. Objective is to provide clients with transparency and control over their transactions. Risk level is medium due to security concerns and integration complexity with existing systems. Impact areas include Client engagement, Finance, and Operations because seamless client communication directly affects retention and revenue assurance.",
+    "priority": "P1",
+    "risk_level": "Medium",
+    "impact_areas": ["Client", "Finance", "Operations"]
+  },
+  {
+    "title": "Renewable Energy Deployment",
+    "scope_of_work": "This project focuses on installing solar panels across corporate offices and warehouses to reduce carbon footprint and energy costs. Priority is P3 since it is part of long-term sustainability goals rather than urgent operational needs. The objective is to transition toward renewable energy sources. Risk level is medium due to upfront investment costs and weather dependence. Impact areas are Sustainability, Finance, and Strategic branding since adopting green energy enhances reputation and long-term cost efficiency.",
+    "priority": "P3",
+    "risk_level": "Medium",
+    "impact_areas": ["Sustainability", "Finance", "Strategic"]
+  },
+  {
+    "title": "Cybersecurity Enhancement",
+    "scope_of_work": "The project entails implementing advanced threat detection, endpoint protection, and continuous monitoring systems. Priority is P0 as it safeguards critical data against cyberattacks. Objective is to strengthen the security posture and protect against unauthorized breaches. Risk level is high because failure may expose sensitive information. Impact areas include Operations, Client trust, and Finance since a data breach could disrupt services, harm reputation, and cause financial penalties.",
+    "priority": "P0",
+    "risk_level": "High",
+    "impact_areas": ["Operations", "Client", "Finance"]
+  },
+  {
+    "title": "Operational Excellence Program",
+    "scope_of_work": "This program will introduce lean methodologies, process optimization, and performance metrics across all departments to eliminate waste and improve efficiency. Priority is P2 as it improves productivity but is not immediately urgent. Objective is to foster a culture of continuous improvement. Risk level is low since implementation is gradual and supported by management. Impact areas are Operations, Strategic alignment, and Finance since cost reduction and better resource utilization lead to stronger business performance.",
+    "priority": "P2",
+    "risk_level": "Low",
+    "impact_areas": ["Operations", "Strategic", "Finance"]
+  },
+  {
+    "title": "Client Feedback Analytics",
+    "scope_of_work": "The project aims to implement AI-driven analytics to evaluate client feedback from surveys, support tickets, and social media. Priority is P3 as it contributes to long-term client satisfaction. Objective is to understand sentiment trends and act proactively on client concerns. Risk level is medium due to reliance on data quality. Impact areas are Client relationships, Strategic insights, and Operations as customer insights shape future offerings and improve service delivery.",
+    "priority": "P3",
+    "risk_level": "Medium",
+    "impact_areas": ["Client", "Strategic", "Operations"]
+  },
+  {
+    "title": "Supply Chain Automation",
+    "scope_of_work": "This project will introduce robotic process automation (RPA) and AI-driven demand forecasting to streamline procurement and logistics. Priority is P1 as efficient supply chains reduce cost and delays. Objective is to increase accuracy in demand planning and reduce manual effort. Risk level is high due to dependency on system integrations and change management. Impact areas include Operations, Finance, and Strategic competitiveness as supply chain resilience is critical to meeting client expectations.",
+    "priority": "P1",
+    "risk_level": "High",
+    "impact_areas": ["Operations", "Finance", "Strategic"]
+  },
+  {
+    "title": "Sustainability Reporting System",
+    "scope_of_work": "The project involves creating an automated system for capturing, validating, and reporting sustainability metrics across business units. Priority is P4 as it is tied to annual reporting requirements rather than urgent needs. Objective is to standardize sustainability data collection and improve transparency. Risk level is low because implementation risk is minimal. Impact areas include Sustainability, Strategic reputation, and Compliance, ensuring the organization meets regulatory and stakeholder expectations.",
+    "priority": "P4",
+    "risk_level": "Low",
+    "impact_areas": ["Sustainability", "Strategic", "Operations"]
+  }
+]
